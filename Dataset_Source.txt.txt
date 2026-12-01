@@ -1,0 +1,20 @@
+DATASET SOURCE
+
+Dataset Name: Online Retail Dataset
+
+Source Organization: UCI Machine Learning Repository
+
+Dataset Link:
+https://archive.ics.uci.edu/dataset/352/online+retail
+
+Description:
+This dataset contains transactions occurring between 01/12/2010 and 09/12/2011 for a UK-based online retail company.
+
+Purpose:
+The dataset is used for practising data cleaning, sales analysis, customer analysis, product analysis and dashboard development.
+
+Currency:
+GBP (£)
+
+Attribution:
+Original dataset provided by the UCI Machine Learning Repository.
