@@ -1,0 +1,21 @@
+# Business Sales Analytics & Revenue Intelligence Dashboard
+
+## Project Type
+Beginner-Level Data Analytics Project
+
+## Objective
+To analyse retail sales data using Microsoft Excel and create an interactive dashboard that presents business performance.
+
+## Main Skills Practiced
+- Data Cleaning
+- Data Analysis
+- PivotTables
+- PivotCharts
+- KPI Calculations
+- Data Visualization
+- Interactive Dashboard Development
+
+## Learning Outcome
+This project helped me understand how to transform raw retail data into useful business insights using Excel.
+
+This is one of my first practical steps in learning data analytics.
