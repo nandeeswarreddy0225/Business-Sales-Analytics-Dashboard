@@ -92,3 +92,9 @@ I am continuously learning and improving my data analytics skills through practi
 ## 🙏 Acknowledgement
 
 Dataset source: UCI Machine Learning Repository – Online Retail Dataset.
+## 📂 Project Files
+
+- [View / Download Excel Workbook](https://docs.google.com/spreadsheets/d/1e90Yo44STlXO6ESOSxq7ZQvUMXeCvjWr/edit?usp=sharing)
+- [View Dashboard Screenshot](screenshot.png)
+- [Project Description](Project_Description.txt)
+- [Dataset Source](Dataset_Source.txt)
